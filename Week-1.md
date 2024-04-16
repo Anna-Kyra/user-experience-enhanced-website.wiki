@@ -1,7 +1,7 @@
 # 1. Analyseren
 ## Backlog
 <img width="1680" alt="Scherm­afbeelding 2024-04-15 om 12 05 36" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/87fe2032-f589-4e84-8f93-d3831ab27d47">
-1. [Backlog](https://github.com/users/KaanKalmi/projects/5/views/1)
+1. [Backlog groot](https://github.com/users/KaanKalmi/projects/5/views/1)
 
 > Userstories verdeelt, om het een geheel te maken doen we later alles in 1 nieuwe repository met behulp van branches.
 2. [Backlog klein](https://github.com/orgs/fdnd-agency/projects/26)
