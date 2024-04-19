@@ -16,6 +16,32 @@
 <img width="1680" alt="Scherm­afbeelding 2024-03-22 om 13 16 34" src="https://github.com/Anna-Kyra/the-web-is-for-everyone-interactive-functionality/assets/144000242/de3544bb-fd07-4483-ad83-ba1922372b8c">
 
 # 2. Ontwerpen
+## Schetsen
+Papieren schets ligt thuis :(.
+
+## UML diagram
+
+
+## Wireframe
+Deze schetsen zijn alleen voor de content en layout. Later ga ik schetsen maken met de styleguide wanneer de HTML goed werkt.
+
+> Aanmelden
+![AANMELDEN](https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/9bbd58cb-212e-4191-a7c4-392409b72377)
+
+> Lid worden
+![LID WORDEN](https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/33090788-e2e7-44fd-af5c-a97a170a9b3d)
+
+> Bedrijf details
+![Bedrijf details](https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/16e5c614-8a42-4705-a238-bacf1b36958b)
+
+> Dashboard
+![DASHBOARD](https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/5250a86c-aea4-4a26-968f-6438c47ff8b3)
+Dashboard had ik nog niet helemaal uitgeschetst, maar in de vorige sprint wel, moet alleen nog redesignet met feedback van opdrachtgever.
+
+### Wireflow
+<img width="1178" alt="Scherm­afbeelding 2024-04-19 om 11 37 24" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/46005b77-7701-4eba-bfe2-58cb31458006">
+
+
 
 # 3. Bouwen
 
