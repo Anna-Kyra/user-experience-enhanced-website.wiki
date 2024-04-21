@@ -9,7 +9,7 @@ Qua iteratief documenteren: kijk eens hoe Jason [zijn proces documenteert](https
 
 Zie schetsen ook als een iteratief proces. Als er nieuwe concepten bij komen (zoals een POST), kun je oude schetsen ook weer uitbreiden.
 
-Checkpoints met 1 punt: 2.2.1, 2.3.2, 2.4.1, 2.4.2 :(, 2.4.3, 2.5.3
+**Checkpoints met 1 punt**: 2.2.1, 2.3.2, 2.4.1, 2.4.2 :(, 2.4.3, 2.5.3
 
 ### Conclusie
 Ik ga weer verder met eerst de HTML goed voor elkaar hebben en goed testen en daarna de styling.
