@@ -11,7 +11,7 @@ Zie schetsen ook als een iteratief proces. Als er nieuwe concepten bij komen (zo
 
 **Checkpoints met 1 punt**: 2.2.1, 2.3.2, 2.4.1, 2.4.2 :(, 2.4.3, 2.5.3
 
-### Conclusie
+### Aanpak
 Ik ga weer verder met eerst de HTML goed voor elkaar hebben en goed testen en daarna de styling.
 
 Voor de documentatie ga ik weer het zelfde doen als hoe Jason het documenteert (hiermee had ik ook al mee ge experimenteert in sprint 7, maar ik kom hier weer op terug). In sprint 9 had ik iteratief gewerkt, maar dan in de kopjes (hoofdstuk tabs) en dan per iteratie. Nu ga ik een kopje maken per iteratie met alles op 1 pagina.
