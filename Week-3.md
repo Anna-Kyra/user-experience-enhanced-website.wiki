@@ -3,6 +3,7 @@
 * performance audit
 
 # 2. Ontwerpen
+## Wireflow
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 24 18" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/4020bcb2-5d28-451b-8385-cd17b3af0518">
 
 # 3. Bouwen
