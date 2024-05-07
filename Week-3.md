@@ -6,6 +6,13 @@
 ## Wireflow
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 24 18" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/4020bcb2-5d28-451b-8385-cd17b3af0518">
 
+## Loading state
+### Loading
+<img width="513" alt="Scherm­afbeelding 2024-05-07 om 21 40 50" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/652ed2fe-4d3a-41bd-8b77-4e488d2e2998">
+### Done
+<img width="597" alt="Scherm­afbeelding 2024-05-07 om 21 42 24" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/7851ca32-470f-483b-a5bb-8c4b4fd7e3af">
+
+
 # 3. Bouwen
 ## GET routes
 ```JS
