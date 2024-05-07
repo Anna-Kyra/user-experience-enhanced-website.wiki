@@ -44,7 +44,11 @@ Dashboard had ik nog niet helemaal uitgeschetst, maar in de vorige sprint wel, m
 
 
 # 3. Bouwen
+* Project is geforked van de leertaak
+* Node is geinstaleerd
+* Een poging gemaakt op de code reactoren van sprint 8 en 9
 
 # 4. Integreren
+* Code staat in render
 
 # 5. Testen
