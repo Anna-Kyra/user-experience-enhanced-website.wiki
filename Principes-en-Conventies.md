@@ -58,6 +58,16 @@ Verder kan de afbeelding bij de gegevens niet weergegeven worden. Maar er kan we
 # Lay out Shift
 
 # Loading optimization 
+* Ik heb geen lazy loading gebruikt, omdat alles boven de vouw gebeurt (er is geen scroll aanwezig).
+* Ben nog niet aan toegekomen om een loading skeleton te maken en toe te passen
+* Wilde voor de sliders al posten wanneer de slider word veranderd. Om dit te laten zien was het de bedoeling om een loading state te maken per slider en een vinkje wanneer dit is afgerond. Ik was hier nog niet aan toegekomen, omdat ik met het posten met de sliders in de knoei was gekomen. 
+Ik heb hiervoor wel schetsen gemaakt (zie hieronder).
+
+### Loading
+<img width="513" alt="Scherm­afbeelding 2024-05-07 om 21 40 50" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/652ed2fe-4d3a-41bd-8b77-4e488d2e2998">
+
+### Done
+<img width="597" alt="Scherm­afbeelding 2024-05-07 om 21 42 24" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/7851ca32-470f-483b-a5bb-8c4b4fd7e3af">
 
 # Responsive images
 
