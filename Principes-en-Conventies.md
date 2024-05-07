@@ -1,10 +1,11 @@
 # Break the web
 ## Performance test
-## PageSpeed insight
 https://pagespeed.web.dev/analysis/https-user-experience-enhanced-website-ew8p-onrender-com-klant-toevoegen-sdgs-1/tufzoqy3cu?form_factor=mobile
 ### Desktop
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 06" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/e1035de2-03a1-4958-8e1c-87beb1efcbbe">
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 25" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/bab56e5a-6439-47fe-a6ce-7a7f90bf0a5c">
+
+De afbeeldingen moet ik nog op een goed formaat zetten, dit heb ik wel gedaan bij het dashboard met het company logo.
 
 ### Mobiel
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 45 58" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/da8c0644-fa79-42f4-8de4-f5f8e9560a12">
@@ -52,4 +53,6 @@ Verder kan de afbeelding bij de gegevens niet weergegeven worden. Maar er kan we
 ### Partial Monochromic
 
 <img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 58" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/14dc3c3d-bf15-40c3-a180-ef903cda691c">
+
+
 
