@@ -17,6 +17,13 @@ Heb geprobeerd om de website te laten werken zonder Javascript. Had eerst de but
 
 Verder kan de afbeelding bij de gegevens niet weergegeven worden. Maar er kan wel een afbeelding gekozen worden (moet dit alleen nog posten).
 
+## Muis/Trackpad
+
+https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/cec4a6a7-0684-42ca-b2fa-0f5b68faa684
+
+
+Heb mij erg gefocust om de tab overal te kunnen krijgen.
+
 
 ## Kleurenblindheid
 [Wiki link](https://github.com/Anna-Kyra/user-experience-enhanced-website/wiki/Week-2#sim-daltonism)
