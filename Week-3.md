@@ -139,6 +139,7 @@ Het sturen van de scores van de geselecteerde sdgs werkt nog niet. Werkte wel, m
 
 
 # 5. Testen
+https://pagespeed.web.dev/analysis/https-user-experience-enhanced-website-ew8p-onrender-com-klant-toevoegen-sdgs-1/tufzoqy3cu?form_factor=mobile
 ## Desktop
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 06" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/e1035de2-03a1-4958-8e1c-87beb1efcbbe">
 <img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 25" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/bab56e5a-6439-47fe-a6ce-7a7f90bf0a5c">
