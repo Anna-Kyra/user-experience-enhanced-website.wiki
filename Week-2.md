@@ -1,3 +1,8 @@
+# 1. Analyseren
+* juiste `<width>` en `<height>` op `<img>`
+* `<picture>` en `<source>` gebruiken om het laden kleiner te maken met avif en webp via directus.
+* loading skeleton
+
 # 2. Ontwerpen
 <img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 03 19" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/da7d91ae-8e48-4a9f-9d26-178af7c2b0c7">
 <img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 03 25" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/f320e9ba-8a8d-4aad-9473-19948bcac10e">
