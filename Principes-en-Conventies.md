@@ -56,6 +56,27 @@ Verder kan de afbeelding bij de gegevens niet weergegeven worden. Maar er kan we
 <img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 58" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/14dc3c3d-bf15-40c3-a180-ef903cda691c">
 
 # Lay out Shift
+## Webp/avif, afbeeldingen resizen
+
+```HTML
+<picture>
+                <source srcset="https://fdnd-agency.directus.app/assets/<%= companies.logo.id %>?avif" type="image/avif">
+                <source srcset="https://fdnd-agency.directus.app/assets/<%= companies.logo.id %>?webp" type="image/webp">
+                <img src="https://fdnd-agency.directus.app/assets/<%= companies.logo.id %>" alt="" height="<%= companies.logo.height %>" width="<%= companies.logo.width %>">
+            </picture>
+```
+```JS
+app.get('/klant-toevoegen/:id', function (request, response) {  
+    fetchJson(apiUrl + '/hf_companies/' + request.params.id + '/?fields=*,logo.id,logo.height,logo.width').then((companiesData) => {
+        fetchJson(apiUrl + `/hf_stakeholders/?filter={"company_id":"${request.params.id}"}`).then((stakeholdersData) => { 
+            response.render('vragenlijst-gegevens', {
+                sdgs: sdgData.data,
+                companies: companiesData.data
+            })
+        })
+    })
+})
+```
 
 # Loading optimization 
 * Ik heb geen lazy loading gebruikt, omdat alles boven de vouw gebeurt (er is geen scroll aanwezig).
@@ -70,4 +91,24 @@ Ik heb hiervoor wel schetsen gemaakt (zie hieronder).
 <img width="597" alt="Scherm­afbeelding 2024-05-07 om 21 42 24" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/7851ca32-470f-483b-a5bb-8c4b4fd7e3af">
 
 # Responsive images
+## Webp/avif, afbeeldingen resizen
+### Company logo
+```HTML
+            <picture>
+                <source srcset="https://fdnd-agency.directus.app/assets/<%= companies.logo.id %>?avif" type="image/avif">
+                <source srcset="https://fdnd-agency.directus.app/assets/<%= companies.logo.id %>?webp" type="image/webp">
+                <img src="https://fdnd-agency.directus.app/assets/<%= companies.logo.id %>" alt="" height="<%= companies.logo.height %>" width="<%= companies.logo.width %>">
+            </picture>
+```
+
+### SDG's
+```HTML
+		<picture>
+			<source srcset="https://fdnd-agency.directus.app/assets/<%= sdg.icon.id %>?format=avif" type="image/avif">
+			<source srcset="https://fdnd-agency.directus.app/assets/<%= sdg.icon.id %>?format=webp" type="image/webp">
+			<img src="https://fdnd-agency.directus.app/assets/<%= sdg.icon.id %>" alt="<%= sdg.title %>" height="100" width="100">	
+		</picture>
+```
+> Had bij de sdg's niet de huidige height en width aangegeven, omdat deze afbeeldingen te groot eruit zagen bij alleen de html.
+ Ik heb dit wel gedaan bij het dashboard met het company logo.
 
