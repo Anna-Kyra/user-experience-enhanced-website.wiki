@@ -1,1 +1,55 @@
-.
+# Break the web
+## Performance test
+## PageSpeed insight
+https://pagespeed.web.dev/analysis/https-user-experience-enhanced-website-ew8p-onrender-com-klant-toevoegen-sdgs-1/tufzoqy3cu?form_factor=mobile
+### Desktop
+<img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 06" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/e1035de2-03a1-4958-8e1c-87beb1efcbbe">
+<img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 25" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/bab56e5a-6439-47fe-a6ce-7a7f90bf0a5c">
+
+### Mobiel
+<img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 45 58" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/da8c0644-fa79-42f4-8de4-f5f8e9560a12">
+<img width="1100" alt="Scherm­afbeelding 2024-05-07 om 20 46 55" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/c34bd4fb-5d43-4fc0-946e-a63f7f9d2459">
+
+## Javascript
+Heb geprobeerd om de website te laten werken zonder Javascript. Had eerst de button die bij de sdg's kiezen eerst op disabled staan, maar dit was geen goed idee. Nu zit er een custom validity op, maar wanneer de javascript eraf is kan je meteen door met het formulier.
+
+Verder kan de afbeelding bij de gegevens niet weergegeven worden. Maar er kan wel een afbeelding gekozen worden (moet dit alleen nog posten).
+
+
+## Kleurenblindheid
+[Wiki link](https://github.com/Anna-Kyra/user-experience-enhanced-website/wiki/Week-2#sim-daltonism)
+
+## Sim daltonism
+### Deuteranopia
+
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 06" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/3f16e272-2976-405b-8ac2-7e8ea2a6e4f4">
+
+### Deuteranomaly
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 18" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/abce8b4c-861a-4778-aa78-da86e5eddbf5">
+
+### Protanopia
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 25" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/0b2be97f-8ddf-4210-ac84-a2abd490e2d8">
+
+### Protanomaly
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 30" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/f4098644-caf6-4c06-bcf9-a509b1c9b6cd">
+
+### Tritanopia
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 41" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/640abf5f-6faf-4817-8ade-18d8de3f07e1">
+
+### Tritanomaly
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 47" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/50a53e74-d649-4b8d-ac16-94f315e1ceae">
+
+### Monochramacy
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 52" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/16d6b979-162b-448e-bf0e-153b88f56b09">
+
+### Partial Monochromic
+
+<img width="865" alt="Scherm­afbeelding 2024-04-26 om 10 09 58" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/14dc3c3d-bf15-40c3-a180-ef903cda691c">
+
