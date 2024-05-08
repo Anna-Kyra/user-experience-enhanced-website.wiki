@@ -119,3 +119,6 @@ Ik heb hiervoor wel schetsen gemaakt (zie hieronder).
 > Had bij de sdg's niet de huidige height en width aangegeven, omdat deze afbeeldingen te groot eruit zagen bij alleen de html.
  Ik heb dit wel gedaan bij het dashboard met het company logo.
 
+# View transitions
+Was daar nog niet aan toegekomen, ik ga dit bij de volgende sprint zeker doen.
+
