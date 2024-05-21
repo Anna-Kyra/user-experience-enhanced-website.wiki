@@ -211,6 +211,12 @@ app.post('/klant-toevoegen-scores/:id', (request, response) => { //post route na
 Het sturen van de scores van de geselecteerde sdgs werkt nog niet. Werkte wel, maar alleen met een score en zonder sdg id en stakeholder id.
 
 # Bouwen- Sprint 11
+### Na feedback Sanne + krijn
+<img width="1680" alt="Scherm­afbeelding 2024-05-21 om 12 34 54" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/ebad0759-c5b7-4fa0-b178-dd2d7af05def">
+<img width="1680" alt="Scherm­afbeelding 2024-05-21 om 12 35 04" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/13b2080e-1723-4753-bade-7e4c01330492">
+<img width="1680" alt="Scherm­afbeelding 2024-05-21 om 12 35 14" src="https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/f16ebfa3-88d1-4f7f-b921-39bda77660a3">
+
+### Feedback Justus
 Flow die ik nu heb ongeveer
 ![WhatsApp Image 2024-05-15 at 12 21 40](https://github.com/Anna-Kyra/user-experience-enhanced-website/assets/144000242/e1ff2dd8-5ad4-4aa4-a111-945a03ec962f)
 
